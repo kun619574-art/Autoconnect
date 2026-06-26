@@ -1,0 +1,67 @@
+{
+  "target_ssid": "莞工全光无线",
+  "wifi": {
+    "connect_when_disconnected": true,
+    "connect_timeout_seconds": 90,
+    "connect_poll_interval_seconds": 3,
+    "connect_retry_interval_seconds": 15,
+    "interface_name": ""
+  },
+  "portal_host": "login.dgut.edu.cn",
+  "portal_origin": "http://login.dgut.edu.cn",
+  "portal_base": "http://login.dgut.edu.cn/eportal/",
+  "ssl_fallback_to_http": true,
+  "service": "",
+  "timeouts": {
+    "http_seconds": 8,
+    "online_poll_seconds": 20,
+    "online_poll_interval_seconds": 2,
+    "portal_post_retries": 2,
+    "portal_post_retry_delay_seconds": 2,
+    "loop_interval_seconds": 180,
+    "failure_interval_seconds": 300
+  },
+  "connectivity_min_successes": 1,
+  "detect_urls": [
+    "http://www.msftconnecttest.com/redirect",
+    "http://www.msftconnecttest.com/connecttest.txt",
+    "http://www.msftncsi.com/ncsi.txt",
+    "http://captive.apple.com/hotspot-detect.html",
+    "http://detectportal.firefox.com/canonical.html",
+    "http://123.123.123.123/"
+  ],
+  "connectivity_checks": [
+    {
+      "url": "http://www.baidu.com/robots.txt",
+      "status": 200,
+      "contains": "Baiduspider",
+      "required": true
+    },
+    {
+      "url": "http://www.msftconnecttest.com/connecttest.txt",
+      "contains": "Microsoft Connect Test"
+    },
+    {
+      "url": "http://www.msftncsi.com/ncsi.txt",
+      "contains": "Microsoft NCSI"
+    },
+    {
+      "url": "http://connectivitycheck.gstatic.com/generate_204",
+      "status": 204
+    }
+  ],
+  "credentials": {
+    "username": "",
+    "password_dpapi_file": "secrets\\password.txt",
+    "username_env": "DGUT_NET_USERNAME",
+    "password_env": "DGUT_NET_PASSWORD"
+  },
+  "logging": {
+    "log_file": "logs/autoconnect.log",
+    "keep_failure_responses": true,
+    "failure_response_dir": "logs/failures"
+  },
+  "headers": {
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36"
+  }
+}

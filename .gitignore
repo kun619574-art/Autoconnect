@@ -1,0 +1,29 @@
+# Local credentials and machine-specific config
+config.json
+secrets/
+.env
+*.local.json
+
+# Runtime logs and captured failure responses
+logs/
+*.log
+
+# Captures that can contain account, portal query, MAC/IP, or screen data
+*.har
+*.mp4
+*.mov
+*.mkv
+video_frames/
+
+# Python cache/build output
+__pycache__/
+*.py[cod]
+*.pyo
+build/
+dist/
+
+# Editor/OS noise
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
